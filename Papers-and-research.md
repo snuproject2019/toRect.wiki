@@ -14,4 +14,6 @@
 3. [Interaction Design and Children](https://sigchi.org/conferences/conference-history/idc/)
 
 ## Papers
-
+[Link](https://drive.google.com/drive/folders/1tRTbcWhL9OjfXuUUPSPjilT_-UZkpYo8?usp=sharing)
+저희 내부적인 용도로만 사용하고 외부에 링크 뿌리지는 말아 주세요
+다른 분들도 드라이브에 파일 넣을 수 있는지는 해봐야 알 것 같네요
