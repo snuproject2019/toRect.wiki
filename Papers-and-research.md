@@ -16,6 +16,7 @@
 4. [Media Lab](https://www.media.mit.edu/research/?filter=groups)
 5. [Media Lab lifelong kindergarten](https://www.media.mit.edu/groups/lifelong-kindergarten/overview/)
 6. [Media Lab 감정처리 - UI 연구시 활용가능성 - 물론 미래에나](https://www.media.mit.edu/groups/affective-computing/overview/)
+7. [ACM Transactions on computer human interaction](https://dl.acm.org/citation.cfm?id=J756&picked=prox)
 
 ## Papers
 [Link](https://drive.google.com/drive/folders/1tRTbcWhL9OjfXuUUPSPjilT_-UZkpYo8?usp=sharing)
