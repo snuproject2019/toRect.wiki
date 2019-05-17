@@ -13,6 +13,9 @@
 1. [한국HCI학회](http://www.hcikorea.org/modules/doc/index.php?doc=search&___M_ID=161)
 2. [SIGCHI](https://sigchi.org/)
 3. [Interaction Design and Children](https://sigchi.org/conferences/conference-history/idc/)
+4. [Media Lab](https://www.media.mit.edu/research/?filter=groups)
+5. [Media Lab lifelong kindergarten](https://www.media.mit.edu/groups/lifelong-kindergarten/overview/)
+6. [Media Lab 감정처리 - UI 연구시 활용가능성 - 물론 미래에나](https://www.media.mit.edu/groups/affective-computing/overview/)
 
 ## Papers
 [Link](https://drive.google.com/drive/folders/1tRTbcWhL9OjfXuUUPSPjilT_-UZkpYo8?usp=sharing)
