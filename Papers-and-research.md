@@ -6,6 +6,7 @@
 - Student groups are among the fastest changing groups(e.g. by ten years now most of them interact with videos and multimedia rather than written materials). > Better if find things that won't change.
 - How can HCI still be "unmessy/appealing" even after new tools(human-computer interfaces) arise? What would be a good methodology to design such an interface? And how much would it impact the overall gaming experience especially for students aged under 15(~18)?
 - How is the impatience forming regarding era and age? Are the developing interfaces resulting impatience to users? The first to be affected will be newly learning(living) students.
+- What would be the UI aspects of design that form UX even after the [machine interface extremely changes](http://tangible.media.mit.edu/project/sociabowl-a-dynamic-table-centerpiece-to-mediate-g/)?
 
 ## Reading sources
 * 그냥 실용적인 지침이 아니라 논문을 쓰시려면 앞뒤 흐름을 알아야 할 것 같네요
