@@ -23,3 +23,7 @@
 저희 내부적인 용도로만 사용하고 외부에 링크 뿌리지는 말아 주세요
 다른 분들도 드라이브에 파일 넣을 수 있는지는 해봐야 알 것 같네요
 1. [inForce](https://dl.acm.org/citation.cfm?id=3295621) 실험적 차세대 UI PoC
+
+## Books
+1. [Lifelong Kindergarten: Cultivating Creativity through Projects, Passion, Peers, and Play](https://www.amazon.com/Lifelong-Kindergarten-Cultivating-Creativity-Projects-ebook/dp/B07534YTP3)
+2. [Coding as a Playground: Programming and Computational Thinking in the Early Childhood Classroom](https://www.amazon.com/Coding-Playground-Programming-Computational-Childhood-ebook/dp/B074PVGHZ3/ref=pd_sim_351_1/143-8187495-9956812?_encoding=UTF8&pd_rd_i=B074PVGHZ3&pd_rd_r=fc58b496-7896-11e9-a48a-7140e5d87a3d&pd_rd_w=ZfBeC&pd_rd_wg=gEu1n&pf_rd_p=90485860-83e9-4fd9-b838-b28a9b7fda30&pf_rd_r=F95VNR7S8EDR2KJRFTHR&psc=1&refRID=F95VNR7S8EDR2KJRFTHR)
