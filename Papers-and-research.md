@@ -19,6 +19,7 @@
 7. [IJHCS](https://www.journals.elsevier.com/international-journal-of-human-computer-studies)
 8. [IJHCI](https://www.tandfonline.com/loi/hihc20)
 9. [IWC](https://academic.oup.com/iwc)
+10. [한국게임학회](http://kcgs.or.kr/modules/doc/index.php?doc=intro)
 
 ## Labs
 1. [HCIL](http://hcil.snu.ac.kr/publications)
@@ -30,6 +31,10 @@
 7. [HCI Stanford](https://hci.stanford.edu/)
 8. [BiD Berkeley](http://bid.berkeley.edu/papers/)
 9. [HCI Carnegie mellon](https://hcii.cmu.edu/research/faculty/grid)
+10. [Media system lab, yonsei](http://msl.yonsei.ac.kr/project.php)
+11. [Digital experience lab, korea](https://dxp.korea.ac.kr/index.php?mid=board_ThSl41&document_srl=714)
+12. [HVR, postech](http://hvr.postech.ac.kr/ko/node/787)
+13. 
 
 
 
