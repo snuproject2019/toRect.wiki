@@ -34,7 +34,8 @@
 10. [Media system lab, yonsei](http://msl.yonsei.ac.kr/project.php)
 11. [Digital experience lab, korea](https://dxp.korea.ac.kr/index.php?mid=board_ThSl41&document_srl=714)
 12. [HVR, postech](http://hvr.postech.ac.kr/ko/node/787)
-13. 
+13. [hci lab. yonsei](http://hci.yonsei.ac.kr/html/papers/dom-journal.html)
+14. [hcid lab](http://hcid.snu.ac.kr/)
 
 
 
